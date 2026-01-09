@@ -8,7 +8,7 @@ from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
 
 # --- CONFIGURATION ---
-MY_API_KEY = "AIzaSyBQUc0mwfUb9FU-7w6voxiUQpxyauUBmSU"
+MY_API_KEY = "YOUR API KEY"
 MODEL_ID = "gemini-2.5-flash-lite" 
 SCOPES = ['https://www.googleapis.com/auth/gmail.readonly']
 
